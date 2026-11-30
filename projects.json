@@ -1,15 +1,15 @@
 {
   "owner": "248Tech",
-  "generated": "2026-11-24T20:31:24.201Z",
+  "generated": "2026-11-30T19:58:32.439Z",
   "loc": {
-    "total": 142466,
+    "total": 144267,
     "languages": {
-      "Python": 4061,
-      "Shell": 2052,
-      "PowerShell": 2763,
-      "HTML": 4164,
-      "JavaScript": 22102,
-      "CSS": 3633,
+      "Python": 5022,
+      "Shell": 2234,
+      "PowerShell": 2851,
+      "HTML": 4521,
+      "JavaScript": 22284,
+      "CSS": 3664,
       "C": 1131,
       "C#": 14724,
       "TypeScript": 53520,
@@ -57,6 +57,14 @@
           "C": 1131
         }
       },
+      "GhostFeed": {
+        "total": 2720,
+        "languages": {
+          "HTML": 928,
+          "C#": 1734,
+          "PowerShell": 58
+        }
+      },
       "fortnite-updates-bot": {
         "total": 1011,
         "languages": {
@@ -66,14 +74,6 @@
           "HTML": 165,
           "JavaScript": 168,
           "CSS": 51
-        }
-      },
-      "GhostFeed": {
-        "total": 2720,
-        "languages": {
-          "HTML": 928,
-          "C#": 1734,
-          "PowerShell": 58
         }
       },
       "ImgConvert": {
@@ -148,17 +148,6 @@
           "CSS": 891
         }
       },
-      "TentGrid": {
-        "total": 9020,
-        "languages": {
-          "Prisma": 442,
-          "TypeScript": 8273,
-          "JavaScript": 6,
-          "CSS": 55,
-          "PowerShell": 145,
-          "Python": 99
-        }
-      },
       "ShowTime": {
         "total": 7504,
         "languages": {
@@ -181,6 +170,17 @@
           "Shell": 517
         }
       },
+      "TentGrid": {
+        "total": 9020,
+        "languages": {
+          "Prisma": 442,
+          "TypeScript": 8273,
+          "JavaScript": 6,
+          "CSS": 55,
+          "PowerShell": 145,
+          "Python": 99
+        }
+      },
       "Tidy": {
         "total": 5994,
         "languages": {
@@ -197,6 +197,17 @@
         "languages": {
           "HTML": 145,
           "C#": 1934
+        }
+      },
+      "TubeQueue": {
+        "total": 1801,
+        "languages": {
+          "HTML": 357,
+          "JavaScript": 182,
+          "CSS": 31,
+          "Python": 961,
+          "PowerShell": 88,
+          "Shell": 182
         }
       }
     }
@@ -374,7 +385,7 @@
         "windows"
       ],
       "stars": 1,
-      "pushed": "2026-11-24T20:12:00Z"
+      "pushed": "2026-11-30T14:33:37Z"
     },
     {
       "name": "ShowTime",
@@ -408,7 +419,7 @@
         "webrtc"
       ],
       "stars": 1,
-      "pushed": "2026-11-20T11:09:31Z"
+      "pushed": "2026-11-27T11:09:33Z"
     },
     {
       "name": "litemap",
@@ -679,6 +690,43 @@
       ],
       "stars": 1,
       "pushed": "2026-11-13T20:11:56Z"
+    },
+    {
+      "name": "TubeQueue",
+      "description": "Send YouTube videos to your Fire TV from Chrome or Telegram, with a real play queue. Plays in SmartTube via ADB; tiny Python helper for Raspberry Pi or Windows.",
+      "site": "https://248tech.github.io/TubeQueue/",
+      "demo": "https://248tech.github.io/TubeQueue/",
+      "repo": "https://github.com/248Tech/TubeQueue",
+      "open": true,
+      "license": "MIT",
+      "download": {
+        "url": "https://github.com/248Tech/TubeQueue/releases/download/v1.0.0/TubeQueue-1.0.0.zip",
+        "file": "TubeQueue-1.0.0.zip",
+        "size": 47690,
+        "version": "v1.0.0",
+        "kind": "binary"
+      },
+      "language": "Python",
+      "topics": [
+        "adb",
+        "android-tv",
+        "cast",
+        "chrome-extension",
+        "fire-tv",
+        "fire-tv-stick",
+        "firestick",
+        "home-automation",
+        "media-control",
+        "python",
+        "raspberry-pi",
+        "self-hosted",
+        "smarttube",
+        "telegram-bot",
+        "youtube",
+        "youtube-queue"
+      ],
+      "stars": 0,
+      "pushed": "2026-11-30T19:58:16Z"
     },
     {
       "name": "GTAIndex-Demo",
