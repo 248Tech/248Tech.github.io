@@ -52,6 +52,21 @@ const FAN = {
   },
 };
 
+// Client websites built by 248Tech. Source stays private (it belongs to the client), so there is no
+// Pages repo to probe: each entry links the client's live production site and gets a "Client Work"
+// tag, no "Source" link, and is never counted as open source. Dropped if the live site is down.
+const CLIENT = [
+  {
+    name: 'SpotlessSerenity',
+    title: 'Spotless Serenity Stays',
+    site: 'https://spotlessserenitystays.ca/',
+    language: 'JavaScript',
+    topics: ['react', 'technical-seo', 'small-business'],
+    pushed: '2026-11-30T21:00:00Z',
+    description: 'Client website for a Hamilton, Ontario cleaning and Airbnb property-management company: React + Vite site with a quote request flow, service-area pages, local-business structured data and an admin dashboard. SEO overhaul: every route prerendered to static HTML, canonical/sitemap domain recovery, real 404s and redirect cleanup. Client work; source private.',
+  },
+];
+
 // Open source = GitHub detected a real SPDX license (e.g. MIT). Repos with no license file or a
 // custom/proprietary one (spdx_id NOASSERTION) are public but not open source.
 const isOpenSource = r => !!r.license?.spdx_id && !['NOASSERTION', 'NONE'].includes(r.license.spdx_id);
@@ -100,7 +115,12 @@ const checked = await Promise.all(repos.map(async r => {
     pushed: r.pushed_at,
   };
 }));
-const projects = checked.filter(Boolean).sort((a, b) => b.stars - a.stars || b.pushed.localeCompare(a.pushed));
+const clients = await Promise.all(CLIENT.map(async c => (await live(c.site)) ? {
+  name: c.name, title: c.title, client: true, description: c.description,
+  site: c.site, demo: c.site, repo: null, open: false, license: null, download: null,
+  language: c.language, topics: c.topics, stars: 0, pushed: c.pushed,
+} : null));
+const projects = [...checked, ...clients].filter(Boolean).sort((a, b) => b.stars - a.stars || b.pushed.localeCompare(a.pushed));
 const loc = await countAll(repos.filter(isOpenSource));
 console.log(`${loc.total} lines of open-source code across ${Object.keys(loc.repos).length} repos`);
 await writeFile(new URL('../projects.json', import.meta.url), JSON.stringify({ owner: OWNER, generated: new Date().toISOString(), loc, projects }, null, 2) + '\n');

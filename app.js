@@ -16,6 +16,7 @@
   const pretty = p => p.title || prettyName(p.name);
   const fmtSize = b => !b ? '' : b >= 1048576 ? (b / 1048576).toFixed(b >= 104857600 ? 0 : 1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
   const projects = data.projects;
+  const kindOf = p => p.open ? 'open' : p.fan ? 'fan' : p.client ? 'client' : 'commercial';
   // Project sites that have no in-browser demo (checked 2026-11-17).
   const SITE_ONLY = new Set(['QwenPad', 'LyricVision', 'GarageIQ', 'fortnite-cosmetics-browser']);
 
@@ -45,16 +46,19 @@
     const meta = el('div', 'meta');
     if (p.commercial) meta.append(el('span', 'chip', 'Commercial'));
     if (p.fan) meta.append(el('span', 'chip', 'Fan Project'));
+    if (p.client) meta.append(el('span', 'chip', 'Client Work'));
     if (p.language) meta.append(el('span', 'chip', p.language));
     for (const t of (p.topics || []).slice(0, 3)) meta.append(el('span', 'chip dim', t));
     if (p.stars) meta.append(el('span', 'chip dim', '★ ' + p.stars));
     const actions = el('div', 'actions');
     // Sites without an in-browser demo get an honest label; demos use sample data, not a live server.
-    const live = el('a', 'btn primary', SITE_ONLY.has(p.name) ? 'Project site' : 'Try demo'); live.href = p.demo || p.site; live.rel = 'noopener';
+    // Client work links the client's real production site.
+    const label = p.client ? 'Visit live site' : SITE_ONLY.has(p.name) ? 'Project site' : 'Try demo';
+    const live = el('a', 'btn primary', label); live.href = p.demo || p.site; live.rel = 'noopener';
     // Open-source projects link their repo; commercial products (private source) link their product site.
-    // Fan projects (private source) have only the demo, so they get no second button.
+    // Fan projects and client work (private source) have only the one link, so no second button.
     actions.append(live);
-    if (!p.fan) {
+    if (!p.fan && !p.client) {
       const second = el('a', 'btn', p.repo ? 'Source' : 'Product site');
       second.href = p.repo || p.site; second.rel = 'noopener';
       actions.append(second);
@@ -88,7 +92,7 @@
   const cards = rest.map(p => {
     const c = build(p);
     c.dataset.lang = p.language || '';
-    c.dataset.kind = p.open ? 'open' : p.fan ? 'fan' : 'commercial';
+    c.dataset.kind = kindOf(p);
     c.dataset.text = [p.name, p.title || '', p.description, p.language, ...(p.topics || [])].join(' ').toLowerCase();
     grid.append(c);
     return c;
@@ -96,10 +100,11 @@
 
   // license filters: open source (OSI license) vs commercial/proprietary
   let kind = '';
-  const KINDS = [['', 'All'], ['open', 'Open source'], ['commercial', 'Commercial']];
-  const nKind = k => rest.filter(p => !k || (p.open ? 'open' : p.fan ? 'fan' : 'commercial') === k).length;
+  const KINDS = [['', 'All'], ['open', 'Open source'], ['commercial', 'Commercial'], ['client', 'Client work']];
+  const nKind = k => rest.filter(p => !k || kindOf(p) === k).length;
   if (nKind('open') && nKind('commercial')) {
     for (const [k, label] of KINDS) {
+      if (k && !nKind(k)) continue;
       const b = el('button', 'fchip', label); b.type = 'button';
       b.append(el('span', 'n', String(nKind(k))));
       b.setAttribute('aria-pressed', String(k === kind));
