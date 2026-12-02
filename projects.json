@@ -1,15 +1,15 @@
 {
   "owner": "248Tech",
-  "generated": "2026-11-30T20:54:43.195Z",
+  "generated": "2026-12-02T12:40:13.110Z",
   "loc": {
-    "total": 144267,
+    "total": 146062,
     "languages": {
       "Shell": 2234,
-      "Python": 5022,
-      "PowerShell": 2851,
-      "HTML": 4521,
+      "Python": 5208,
+      "PowerShell": 2910,
+      "HTML": 5434,
       "C": 1131,
-      "JavaScript": 22284,
+      "JavaScript": 22921,
       "CSS": 3664,
       "C#": 14724,
       "TypeScript": 53520,
@@ -47,16 +47,6 @@
           "C": 1131
         }
       },
-      "fortnite-cosmetics-browser": {
-        "total": 3988,
-        "languages": {
-          "HTML": 188,
-          "JavaScript": 2720,
-          "CSS": 510,
-          "Shell": 5,
-          "Python": 565
-        }
-      },
       "fortnite-updates-bot": {
         "total": 1011,
         "languages": {
@@ -66,6 +56,16 @@
           "HTML": 165,
           "JavaScript": 168,
           "CSS": 51
+        }
+      },
+      "fortnite-cosmetics-browser": {
+        "total": 3988,
+        "languages": {
+          "HTML": 188,
+          "JavaScript": 2720,
+          "CSS": 510,
+          "Shell": 5,
+          "Python": 565
         }
       },
       "GhostFeed": {
@@ -83,6 +83,14 @@
           "HTML": 205,
           "JavaScript": 112,
           "CSS": 37
+        }
+      },
+      "Launchpad": {
+        "total": 1607,
+        "languages": {
+          "HTML": 911,
+          "PowerShell": 59,
+          "JavaScript": 637
         }
       },
       "LyricVision": {
@@ -148,17 +156,6 @@
           "CSS": 891
         }
       },
-      "TentGrid": {
-        "total": 9020,
-        "languages": {
-          "Prisma": 442,
-          "TypeScript": 8273,
-          "JavaScript": 6,
-          "CSS": 55,
-          "PowerShell": 145,
-          "Python": 99
-        }
-      },
       "ShowTime": {
         "total": 7504,
         "languages": {
@@ -181,6 +178,17 @@
           "Shell": 517
         }
       },
+      "TentGrid": {
+        "total": 9020,
+        "languages": {
+          "Prisma": 442,
+          "TypeScript": 8273,
+          "JavaScript": 6,
+          "CSS": 55,
+          "PowerShell": 145,
+          "Python": 99
+        }
+      },
       "Tidy": {
         "total": 5994,
         "languages": {
@@ -200,12 +208,12 @@
         }
       },
       "TubeQueue": {
-        "total": 1801,
+        "total": 1989,
         "languages": {
-          "HTML": 357,
+          "HTML": 359,
           "JavaScript": 182,
           "CSS": 31,
-          "Python": 961,
+          "Python": 1147,
           "PowerShell": 88,
           "Shell": 182
         }
@@ -385,7 +393,7 @@
         "windows"
       ],
       "stars": 1,
-      "pushed": "2026-11-30T14:33:37Z"
+      "pushed": "2026-12-02T06:57:49Z"
     },
     {
       "name": "ShowTime",
@@ -692,24 +700,41 @@
       "pushed": "2026-11-13T20:11:56Z"
     },
     {
-      "name": "SpotlessSerenity",
-      "title": "Spotless Serenity Stays",
-      "client": true,
-      "description": "Client website for a Hamilton, Ontario cleaning and Airbnb property-management company: React + Vite site with a quote request flow, service-area pages, local-business structured data and an admin dashboard. SEO overhaul: every route prerendered to static HTML, canonical/sitemap domain recovery, real 404s and redirect cleanup. Client work; source private.",
-      "site": "https://spotlessserenitystays.ca/",
-      "demo": "https://spotlessserenitystays.ca/",
-      "repo": null,
-      "open": false,
-      "license": null,
-      "download": null,
-      "language": "JavaScript",
+      "name": "Launchpad",
+      "description": "One window for every project on your PC. Zero-config, zero-dependency Windows launcher: auto-detects and starts dev servers, desktop apps and scripts, with live logs, URL detection and git status.",
+      "site": "https://248tech.github.io/Launchpad/",
+      "demo": "https://248tech.github.io/Launchpad/",
+      "repo": "https://github.com/248Tech/Launchpad",
+      "open": true,
+      "license": "MIT",
+      "download": {
+        "url": "https://github.com/248Tech/Launchpad/releases/download/v1.0.0/Launchpad.zip",
+        "file": "Launchpad.zip",
+        "size": 33017,
+        "version": "v1.0.0",
+        "kind": "binary"
+      },
+      "language": "HTML",
       "topics": [
-        "react",
-        "technical-seo",
-        "small-business"
+        "dashboard",
+        "dev-server",
+        "developer-tools",
+        "devtools",
+        "launcher",
+        "localhost",
+        "monorepo",
+        "nodejs",
+        "npm-scripts",
+        "process-manager",
+        "productivity",
+        "project-launcher",
+        "self-hosted",
+        "windows",
+        "zero-config",
+        "zero-dependency"
       ],
       "stars": 0,
-      "pushed": "2026-11-30T21:00:00Z"
+      "pushed": "2026-12-02T12:39:29Z"
     },
     {
       "name": "TubeQueue",
@@ -746,7 +771,27 @@
         "youtube-queue"
       ],
       "stars": 0,
-      "pushed": "2026-11-30T19:58:16Z"
+      "pushed": "2026-12-01T06:06:03Z"
+    },
+    {
+      "name": "SpotlessSerenity",
+      "title": "Spotless Serenity Stays",
+      "client": true,
+      "description": "Client website for a Hamilton, Ontario cleaning and Airbnb property-management company: React + Vite site with a quote request flow, service-area pages, local-business structured data and an admin dashboard. SEO overhaul: every route prerendered to static HTML, canonical/sitemap domain recovery, real 404s and redirect cleanup. Client work; source private.",
+      "site": "https://spotlessserenitystays.ca/",
+      "demo": "https://spotlessserenitystays.ca/",
+      "repo": null,
+      "open": false,
+      "license": null,
+      "download": null,
+      "language": "JavaScript",
+      "topics": [
+        "react",
+        "technical-seo",
+        "small-business"
+      ],
+      "stars": 0,
+      "pushed": "2026-11-30T21:00:00Z"
     },
     {
       "name": "GTAIndex-Demo",
