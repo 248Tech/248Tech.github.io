@@ -8,7 +8,7 @@ Commercial products with private source (currently RentalOS) are listed through 
 
 Unofficial fan projects with private source (currently GTAIndex) are listed the same way through their public demo repo via the `FAN` map in `scripts/build.mjs`: they get a "Fan Project" tag and a **Try demo** button only, and count as neither open source nor commercial.
 
-Client websites (currently Spotless Serenity Stays) have private source owned by the client and no Pages repo, so they come from the `CLIENT` list in `scripts/build.mjs`: they link the client's live production site with a **Visit live site** button, get a "Client Work" tag and filter, and are never counted as open source.
+Client websites (currently Spotless Serenity Stays) have private source owned by the client and no Pages repo, so they come from the `CLIENT` list in `scripts/build.mjs`: they link the client's live production site with a **Visit live site** button, get a "Client Work" tag, and are never counted as open source. 248Tech's own site (248tech.com, private source) uses the same list with `company: true` and gets a "Company Site" tag instead. Both sit under the **Websites** filter.
 
 "Open source" means GitHub detects a real SPDX license in the repo (e.g. MIT). Repos with no license file or a custom/proprietary license (such as source-available GarageIQ) are excluded from both the hero's open-source stat and the lines-of-code counter, which only counts open-source repositories.
 

@@ -42,17 +42,18 @@
     art.setAttribute('aria-hidden', 'true');
     const body = el('div', 'body');
     if (tag === 'feature') body.append(el('span', 'tag', 'Flagship project'));
-    body.append(el(tag === 'feature' ? 'h3' : 'h3', null, pretty(p)), el('p', 'desc', p.description || 'No description yet.'));
+    // Explicit titles are already brand-cased (e.g. "248Tech.com"), so they skip the CSS capitalize.
+    body.append(el('h3', p.title ? 'as-is' : null, pretty(p)), el('p', 'desc', p.description || 'No description yet.'));
     const meta = el('div', 'meta');
     if (p.commercial) meta.append(el('span', 'chip', 'Commercial'));
     if (p.fan) meta.append(el('span', 'chip', 'Fan Project'));
-    if (p.client) meta.append(el('span', 'chip', 'Client Work'));
+    if (p.client) meta.append(el('span', 'chip', p.company ? 'Company Site' : 'Client Work'));
     if (p.language) meta.append(el('span', 'chip', p.language));
     for (const t of (p.topics || []).slice(0, 3)) meta.append(el('span', 'chip dim', t));
     if (p.stars) meta.append(el('span', 'chip dim', '★ ' + p.stars));
     const actions = el('div', 'actions');
     // Sites without an in-browser demo get an honest label; demos use sample data, not a live server.
-    // Client work links the client's real production site.
+    // Client work and the company site link the real production site.
     const label = p.client ? 'Visit live site' : SITE_ONLY.has(p.name) ? 'Project site' : 'Try demo';
     const live = el('a', 'btn primary', label); live.href = p.demo || p.site; live.rel = 'noopener';
     // Open-source projects link their repo; commercial products (private source) link their product site.
@@ -100,7 +101,7 @@
 
   // license filters: open source (OSI license) vs commercial/proprietary
   let kind = '';
-  const KINDS = [['', 'All'], ['open', 'Open source'], ['commercial', 'Commercial'], ['client', 'Client work']];
+  const KINDS = [['', 'All'], ['open', 'Open source'], ['commercial', 'Commercial'], ['client', 'Websites']];
   const nKind = k => rest.filter(p => !k || kindOf(p) === k).length;
   if (nKind('open') && nKind('commercial')) {
     for (const [k, label] of KINDS) {

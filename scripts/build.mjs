@@ -52,7 +52,7 @@ const FAN = {
   },
 };
 
-// Client websites built by 248Tech. Source stays private (it belongs to the client), so there is no
+// Client websites built by 248Tech, plus 248Tech's own site (company: true). Source stays private, so there is no
 // Pages repo to probe: each entry links the client's live production site and gets a "Client Work"
 // tag, no "Source" link, and is never counted as open source. Dropped if the live site is down.
 const CLIENT = [
@@ -64,6 +64,17 @@ const CLIENT = [
     topics: ['react', 'technical-seo', 'small-business'],
     pushed: '2026-11-30T21:00:00Z',
     description: 'Client website for a Hamilton, Ontario cleaning and Airbnb property-management company: React + Vite site with a quote request flow, service-area pages, local-business structured data and an admin dashboard. SEO overhaul: every route prerendered to static HTML, canonical/sitemap domain recovery, real 404s and redirect cleanup. Client work; source private.',
+  },
+  {
+    // 248Tech's own company site: same treatment as client sites, but tagged "Company Site".
+    name: '248Tech',
+    title: '248Tech.com',
+    company: true,
+    site: 'https://248tech.com/',
+    language: 'TypeScript',
+    topics: ['nextjs', 'technical-seo', 'web-development'],
+    pushed: '2026-03-24T11:42:53Z',
+    description: "248Tech's own company website: a Next.js 16 + React 19 site for web development, SEO and software services, with city landing pages, a blog, a live chat widget, a contact form with email delivery and a signed-in client dashboard. FAQ and breadcrumb structured data, generated sitemap, about 150 prerendered pages. Source private.",
   },
 ];
 
@@ -116,7 +127,7 @@ const checked = await Promise.all(repos.map(async r => {
   };
 }));
 const clients = await Promise.all(CLIENT.map(async c => (await live(c.site)) ? {
-  name: c.name, title: c.title, client: true, description: c.description,
+  name: c.name, title: c.title, client: true, ...(c.company && { company: true }), description: c.description,
   site: c.site, demo: c.site, repo: null, open: false, license: null, download: null,
   language: c.language, topics: c.topics, stars: 0, pushed: c.pushed,
 } : null));

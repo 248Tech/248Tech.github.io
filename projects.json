@@ -1,16 +1,16 @@
 {
   "owner": "248Tech",
-  "generated": "2026-12-02T12:40:13.110Z",
+  "generated": "2026-12-06T20:44:15.014Z",
   "loc": {
-    "total": 146062,
+    "total": 146413,
     "languages": {
-      "Shell": 2234,
-      "Python": 5208,
       "PowerShell": 2910,
-      "HTML": 5434,
+      "HTML": 5438,
+      "Python": 5208,
+      "Shell": 2234,
+      "JavaScript": 23252,
+      "CSS": 3680,
       "C": 1131,
-      "JavaScript": 22921,
-      "CSS": 3664,
       "C#": 14724,
       "TypeScript": 53520,
       "Prisma": 1754,
@@ -20,10 +20,11 @@
       "Svelte": 2131
     },
     "repos": {
-      "7dtd-region-healer": {
-        "total": 168,
+      "DarkNotepad": {
+        "total": 1036,
         "languages": {
-          "Shell": 168
+          "PowerShell": 763,
+          "HTML": 273
         }
       },
       "Autoresponder": {
@@ -32,19 +33,20 @@
           "Python": 1406
         }
       },
-      "DarkNotepad": {
-        "total": 1036,
+      "7dtd-region-healer": {
+        "total": 168,
         "languages": {
-          "PowerShell": 763,
-          "HTML": 273
+          "Shell": 168
         }
       },
-      "GhostReel": {
-        "total": 1299,
+      "fortnite-cosmetics-browser": {
+        "total": 3988,
         "languages": {
-          "PowerShell": 32,
-          "Shell": 136,
-          "C": 1131
+          "HTML": 188,
+          "JavaScript": 2720,
+          "CSS": 510,
+          "Shell": 5,
+          "Python": 565
         }
       },
       "fortnite-updates-bot": {
@@ -58,14 +60,12 @@
           "CSS": 51
         }
       },
-      "fortnite-cosmetics-browser": {
-        "total": 3988,
+      "GhostReel": {
+        "total": 1299,
         "languages": {
-          "HTML": 188,
-          "JavaScript": 2720,
-          "CSS": 510,
-          "Shell": 5,
-          "Python": 565
+          "PowerShell": 32,
+          "Shell": 136,
+          "C": 1131
         }
       },
       "GhostFeed": {
@@ -86,9 +86,9 @@
         }
       },
       "Launchpad": {
-        "total": 1607,
+        "total": 1609,
         "languages": {
-          "HTML": 911,
+          "HTML": 913,
           "PowerShell": 59,
           "JavaScript": 637
         }
@@ -101,11 +101,11 @@
         }
       },
       "litemap": {
-        "total": 10848,
+        "total": 11197,
         "languages": {
-          "HTML": 652,
-          "CSS": 447,
-          "JavaScript": 9749
+          "HTML": 654,
+          "CSS": 463,
+          "JavaScript": 10080
         }
       },
       "MeasureTent": {
@@ -156,14 +156,6 @@
           "CSS": 891
         }
       },
-      "ShowTime": {
-        "total": 7504,
-        "languages": {
-          "JavaScript": 6764,
-          "HTML": 291,
-          "CSS": 449
-        }
-      },
       "RTSPanda": {
         "total": 15720,
         "languages": {
@@ -187,6 +179,14 @@
           "CSS": 55,
           "PowerShell": 145,
           "Python": 99
+        }
+      },
+      "ShowTime": {
+        "total": 7504,
+        "languages": {
+          "JavaScript": 6764,
+          "HTML": 291,
+          "CSS": 449
         }
       },
       "Tidy": {
@@ -393,7 +393,7 @@
         "windows"
       ],
       "stars": 1,
-      "pushed": "2026-12-02T06:57:49Z"
+      "pushed": "2026-12-06T17:54:34Z"
     },
     {
       "name": "ShowTime",
@@ -427,7 +427,7 @@
         "webrtc"
       ],
       "stars": 1,
-      "pushed": "2026-11-27T11:09:33Z"
+      "pushed": "2026-12-04T11:08:48Z"
     },
     {
       "name": "litemap",
@@ -468,7 +468,44 @@
         "zero-dependencies"
       ],
       "stars": 1,
-      "pushed": "2026-11-17T19:40:56Z"
+      "pushed": "2026-12-03T16:59:19Z"
+    },
+    {
+      "name": "Launchpad",
+      "description": "One window for every project on your PC. Zero-config, zero-dependency Windows launcher: auto-detects and starts dev servers, desktop apps and scripts, with live logs, URL detection and git status.",
+      "site": "https://248tech.github.io/Launchpad/",
+      "demo": "https://248tech.github.io/Launchpad/",
+      "repo": "https://github.com/248Tech/Launchpad",
+      "open": true,
+      "license": "MIT",
+      "download": {
+        "url": "https://github.com/248Tech/Launchpad/releases/download/v1.0.0/Launchpad.zip",
+        "file": "Launchpad.zip",
+        "size": 33017,
+        "version": "v1.0.0",
+        "kind": "binary"
+      },
+      "language": "HTML",
+      "topics": [
+        "dashboard",
+        "dev-server",
+        "developer-tools",
+        "devtools",
+        "launcher",
+        "localhost",
+        "monorepo",
+        "nodejs",
+        "npm-scripts",
+        "process-manager",
+        "productivity",
+        "project-launcher",
+        "self-hosted",
+        "windows",
+        "zero-config",
+        "zero-dependency"
+      ],
+      "stars": 1,
+      "pushed": "2026-12-02T16:21:41Z"
     },
     {
       "name": "Tidy",
@@ -700,43 +737,6 @@
       "pushed": "2026-11-13T20:11:56Z"
     },
     {
-      "name": "Launchpad",
-      "description": "One window for every project on your PC. Zero-config, zero-dependency Windows launcher: auto-detects and starts dev servers, desktop apps and scripts, with live logs, URL detection and git status.",
-      "site": "https://248tech.github.io/Launchpad/",
-      "demo": "https://248tech.github.io/Launchpad/",
-      "repo": "https://github.com/248Tech/Launchpad",
-      "open": true,
-      "license": "MIT",
-      "download": {
-        "url": "https://github.com/248Tech/Launchpad/releases/download/v1.0.0/Launchpad.zip",
-        "file": "Launchpad.zip",
-        "size": 33017,
-        "version": "v1.0.0",
-        "kind": "binary"
-      },
-      "language": "HTML",
-      "topics": [
-        "dashboard",
-        "dev-server",
-        "developer-tools",
-        "devtools",
-        "launcher",
-        "localhost",
-        "monorepo",
-        "nodejs",
-        "npm-scripts",
-        "process-manager",
-        "productivity",
-        "project-launcher",
-        "self-hosted",
-        "windows",
-        "zero-config",
-        "zero-dependency"
-      ],
-      "stars": 0,
-      "pushed": "2026-12-02T12:39:29Z"
-    },
-    {
       "name": "TubeQueue",
       "description": "Send YouTube videos to your Fire TV from Chrome or Telegram, with a real play queue. Plays in SmartTube via ADB; tiny Python helper for Raspberry Pi or Windows.",
       "site": "https://248tech.github.io/TubeQueue/",
@@ -886,6 +886,27 @@
       ],
       "stars": 0,
       "pushed": "2026-11-16T16:54:18Z"
+    },
+    {
+      "name": "248Tech",
+      "title": "248Tech.com",
+      "client": true,
+      "company": true,
+      "description": "248Tech's own company website: a Next.js 16 + React 19 site for web development, SEO and software services, with city landing pages, a blog, a live chat widget, a contact form with email delivery and a signed-in client dashboard. FAQ and breadcrumb structured data, generated sitemap, about 150 prerendered pages. Source private.",
+      "site": "https://248tech.com/",
+      "demo": "https://248tech.com/",
+      "repo": null,
+      "open": false,
+      "license": null,
+      "download": null,
+      "language": "TypeScript",
+      "topics": [
+        "nextjs",
+        "technical-seo",
+        "web-development"
+      ],
+      "stars": 0,
+      "pushed": "2026-03-24T11:42:53Z"
     }
   ]
 }
